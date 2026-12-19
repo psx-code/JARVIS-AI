@@ -11,6 +11,25 @@
 
 ---
 
+## Quick start
+
+Windows · Python 3.11+ · Gemini API key
+
+```powershell
+git clone https://github.com/psx-code/JARVIS-AI.git
+cd JARVIS-AI
+cd "JARVIS px1tr"
+python -m pip install -r requirements.txt
+python -m pip install PyQt6
+python main.py
+```
+
+On first launch, follow the setup screen to enter your API keys. See [Setup](#setup) for key links and [Voice Command Examples](#voice-command-examples) for things to try.
+
+**Try asking** “What’s on my screen?” or “Set a reminder for tomorrow at 9am.”
+
+If you find the project useful, consider giving it a star.
+
 ## What is this?
 
 JARVIS is a real-time, always-listening voice AI assistant that runs on your Windows PC. It uses Google's Gemini Live API for native audio — meaning it hears you speak, thinks, and speaks back in a natural voice with no push-to-talk required. Every capability is triggered by voice, with no typing needed.
@@ -173,7 +192,8 @@ Built with **PyQt6** — a custom animated interface featuring:
 ```bash
 # 1. Clone the repo
 git clone https://github.com/psx-code/JARVIS-AI.git
-cd JARVIS px1tr
+cd JARVIS-AI
+cd "JARVIS px1tr"
 
 # 2. Install dependencies
 pip install -r requirements.txt
